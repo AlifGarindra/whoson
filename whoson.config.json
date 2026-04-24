@@ -1,0 +1,5 @@
+{
+  "sessionExpiry": "8h",
+  "logWindow": "7d",
+  "warnIfOlderThan": "4h"
+}
